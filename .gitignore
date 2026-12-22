@@ -1,0 +1,9 @@
+/.xmake/
+/build/
+/lib/
+/diagnostic-backups/
+/.superpowers/
+*.dll
+*.pdb
+*.obj
+/release-backups/
